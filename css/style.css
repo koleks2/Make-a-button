@@ -1,0 +1,25 @@
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+button {
+    font-size: 20px;
+    background-color: #1d851d;
+    color: #0d2b05;
+    border-radius: 4px;
+    border: 0;
+    width: 200px;
+    height: 70px;
+    box-shadow: 0 0 10px #1d851d;
+    transition: all 0.8s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+button:hover {
+    cursor: pointer;
+    box-shadow: 0 0 40px #38e338;
+    background-color: #28b428;
+}
